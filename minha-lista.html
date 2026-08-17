@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieFlix - Minha Lista</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MovieFlix</h1>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="index.html#populares">Populares</a></li>
+                <li><a href="categorias.html">Categorias</a></li>
+                <li><a href="minha-lista.html" class="active">Minha Lista</a></li>
+                <li><a href="perfil.html">Meu Perfil</a></li>
+            </ul>
+        </nav>
+        
+        <form action="#" method="GET">
+            <input type="text" placeholder="Buscar filmes..." name="search" required>
+            <button type="submit">Buscar</button>
+        </form>
+    </header>
+
+    <hr>
+
+    <main style="max-width: 1100px; margin: 30px auto; padding: 0 20px;">
+        <section id="secao-minha-lista">
+            <h2>Minha Lista</h2>
+            <p>Seus filmes e séries salvos para assistir mais tarde:</p>
+
+            <div id="container-lista" class="grid-filmes" style="margin-top: 25px;">
+                <p>Carregando sua lista...</p>
+            </div>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 MovieFlix. Todos os direitos reservados.</p>
+        <ul>
+            <li><a href="#">Termos de Uso</a></li>
+            <li><a href="#">Política de Privacidade</a></li>
+            <li><a href="#">Ajuda</a></li>
+        </ul>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

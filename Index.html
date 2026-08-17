@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieFlix - Seu Portal de Filmes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MovieFlix</h1>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Início</a></li>
+                <li><a href="#populares">Populares</a></li>
+                <li><a href="categorias.html">Categorias</a></li>
+                <li><a href="minha-lista.html">Minha Lista</a></li>
+            </ul>
+        </nav>
+        
+        <div class="header-right">
+            <form action="#" method="GET" class="search-form">
+                <input type="text" placeholder="Buscar filmes..." name="search" required>
+                <button type="submit">🔍</button>
+            </form>
+
+            <div class="user-actions">
+                <a href="login.html" class="btn-secundario">Entrar</a>
+                <a href="cadastro.html" class="btn-destaque">Cadastrar</a>
+                <a href="perfil.html" class="profile-link" title="Meu Perfil">
+                    <img src="https://via.placeholder.com/40" alt="Foto de Perfil" class="header-avatar">
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <div class="hero-content">
+                <span class="badge-destaque">#1 EM ALTA HOJE</span>
+                <h2>O Pressionador de Código</h2>
+                <p class="meta-info">
+                    <span class="nota">★ 9.8</span>
+                    <span>2026</span>
+                    <span class="idade">12+</span>
+                    <span>2h 15m</span>
+                </p>
+                <p class="sinopse">Um desenvolvedor destemido luta contra bugs gigantescos para colocar seu projeto completo em produção antes do prazo final.</p>
+                <div class="hero-buttons">
+                    <button type="button" class="btn-play">▶ Assistir Agora</button>
+                    <button type="button" class="btn-info" id="btn-mais-info">ℹ Mais Informações</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="populares">
+            <h2>Populares na MovieFlix</h2>
+            <div class="grid-filmes">
+                <p class="carregando">Carregando filmes em destaque...</p>
+            </div>
+        </section>
+
+        <section id="categorias">
+            <h2>Navegue por Categorias</h2>
+            <ul class="lista-categorias">
+                <li><a href="categorias.html">🔥 Ação e Aventura</a></li>
+                <li><a href="categorias.html">😂 Comédia</a></li>
+                <li><a href="categorias.html">🎭 Drama</a></li>
+                <li><a href="categorias.html">🚀 Ficção Científica</a></li>
+                <li><a href="categorias.html">👻 Terror</a></li>
+            </ul>
+        </section>
+
+        <section id="newsletter">
+            <div class="newsletter-card">
+                <h2>Fique por dentro dos lançamentos</h2>
+                <p>Cadastre seu e-mail para receber notificações de novos filmes adicionados ao catálogo.</p>
+                
+                <form action="#" method="POST" class="form-inline">
+                    <div class="input-field">
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                    </div>
+                    <div class="input-field">
+                        <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
+                    </div>
+                    <button type="submit" class="btn-destaque">Quero Receber</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div id="modal-filme" class="modal-container">
+        <div class="modal-content">
+            <span class="btn-fechar" id="fechar-modal">&times;</span>
+            <div class="modal-body">
+                <h2>O Pressionador de Código</h2>
+                <p class="modal-meta">2026 • 12 anos • Ficção Científica / Ação</p>
+                <hr class="divisor-modal">
+                <p><strong>Sinopse Completa:</strong> Em um futuro onde o código comanda a infraestrutura global, um bug crítico ameaça derrubar os servidores mundiais. Alex, um programador sênior, precisa compilar o código definitivo enquanto enfrenta erros de sintaxe e prazos impossíveis impostos pela diretoria.</p>
+                <br>
+                <p><strong>Elenco:</strong> Alan Turing Jr., Ada Lovelace II, Linus Torvalds</p>
+                <p><strong>Direção:</strong> Guilherme Dev</p>
+                <br>
+                <button type="button" class="btn-play">▶ Começar a Assistir</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 MovieFlix. Todos os direitos reservados.</p>
+        <ul>
+            <li><a href="#">Termos de Uso</a></li>
+            <li><a href="#">Política de Privacidade</a></li>
+            <li><a href="#">Ajuda</a></li>
+        </ul>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

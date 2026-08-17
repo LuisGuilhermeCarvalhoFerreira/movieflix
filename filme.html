@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieFlix - Detalhes do Filme</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MovieFlix</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="categorias.html">Categorias</a></li>
+                <li><a href="minha-lista.html">Minha Lista</a></li>
+                <li><a href="perfil.html">Meu Perfil</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main style="padding: 30px 4%; text-align: center;" id="detalhes-container">
+        <p>Carregando informações do filme...</p>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 MovieFlix. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>
+        // Executa ao carregar a página filme.html
+        document.addEventListener('DOMContentLoaded', () => {
+            carregarDetalhesDoFilme();
+        });
+    </script>
+</body>
+</html>

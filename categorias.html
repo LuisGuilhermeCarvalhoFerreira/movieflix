@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieFlix - Categorias</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MovieFlix</h1>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="index.html#populares">Populares</a></li>
+                <li><a href="categorias.html" class="active">Categorias</a></li>
+                <li><a href="minha-lista.html">Minha Lista</a></li>
+                <li><a href="perfil.html">Meu Perfil</a></li>
+            </ul>
+        </nav>
+        
+        <form action="#" method="GET">
+            <input type="text" placeholder="Buscar filmes..." name="search" required>
+            <button type="submit">Buscar</button>
+        </form>
+    </header>
+
+    <hr>
+
+    <main style="max-width: 1100px; margin: 30px auto; padding: 0 20px;">
+        <section id="secao-categorias">
+            <h2>Explorar por Categoria</h2>
+            <p>Selecione um gênero para filtrar os filmes:</p>
+
+            <div class="filtros-categorias" style="margin: 20px 0; display: flex; gap: 10px; flex-wrap: wrap;">
+                <button class="btn-categoria active" data-genero="todos">Todos</button>
+                <button class="btn-categoria" data-genero="28">Ação</button>
+                <button class="btn-categoria" data-genero="35">Comédia</button>
+                <button class="btn-categoria" data-genero="18">Drama</button>
+                <button class="btn-categoria" data-genero="878">Ficção Científica</button>
+                <button class="btn-categoria" data-genero="27">Terror</button>
+                <button class="btn-categoria" data-genero="10749">Romance</button>
+                <button class="btn-categoria" data-genero="16">Animação</button>
+            </div>
+
+            <div id="grid-categorias" class="grid-filmes">
+                <p>Carregando filmes...</p>
+            </div>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 MovieFlix. Todos os direitos reservados.</p>
+        <ul>
+            <li><a href="#">Termos de Uso</a></li>
+            <li><a href="#">Política de Privacidade</a></li>
+            <li><a href="#">Ajuda</a></li>
+        </ul>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
